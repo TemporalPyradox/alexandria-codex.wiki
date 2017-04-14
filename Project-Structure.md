@@ -8,7 +8,7 @@ These entities would be recursive - with each being able to be used as a compone
 
 An entity table could define a specific value of data, reference a data value from elsewhere, make a reference to a componant or offer a choice of one or more options from a list of specified components. Ideally, choices should be customizable based on specified rules.
 
-For example, a character has 10 Strength (specified value) giving them a carrying capacity of Strength*2+10=30 (referencing data from elsewhere excel style), and a selection of skills (reference to a specific component). They can also chose a class between Wizard, Rogue, Fighter and Barbarian (choice from a list of specified components). The Barbarian option is only available because the Fighter has >10 Strength (specified rule) otherwise it would not be a valid choice.
+For example, a character has 10 Strength (specified value) giving them a carrying capacity of Strength*2+10=30 (referencing data from elsewhere excel style), and a selection of skills (reference to a specific component). They can also chose a class between Wizard, Rogue, Fighter or Barbarian (choice from a list of specified components). The Barbarian option is only available because the character has >=10 Strength (specified rule) otherwise it would not be a valid choice.
 
 So each entity needs not only a table of possible values, but each column in that table needs to have a form of validation that defines the kinds of inputs it can have. That means we need to differentiate between viewing an entity and editing it.
 
